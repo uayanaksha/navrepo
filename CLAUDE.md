@@ -1,8 +1,12 @@
 # Resume Plan — navrepo manual generation
 
-This file lets a fresh session pick up exactly where the previous one
-left off. It captures **what was built**, **what's pending**, and the
-**style conventions** to keep the manual consistent.
+> **STATUS: COMPLETE (2026-05-28).** All sections (01–15 + appendix) are
+> written — 142 markdown files, 0 broken cross-links. The pending lists
+> below are kept as a record of what was built. If extending the manual,
+> follow the **style conventions** further down.
+
+This file captures **what was built** and the **style conventions** to
+keep the manual consistent.
 
 ---
 
@@ -29,12 +33,12 @@ Root layout:
 ├── 08-maintainers/            ← DONE
 ├── 09-unknown-tech/           ← DONE
 ├── 10-features-refactors/     ← DONE
-├── 11-tooling/                ← PARTIAL (3 of 8 files)
-├── 12-mindset/                ← PENDING
-├── 13-hidden-knowledge/       ← PENDING
-├── 14-advanced/               ← PENDING
-├── 15-language-ecosystems/    ← PENDING
-└── appendix/                  ← PENDING
+├── 11-tooling/                ← DONE (8 files)
+├── 12-mindset/                ← DONE (9 files)
+├── 13-hidden-knowledge/       ← DONE (17 files)
+├── 14-advanced/               ← DONE (12 files)
+├── 15-language-ecosystems/    ← DONE (8 files)
+└── appendix/                  ← DONE (8 files)
 ```
 
 ---
